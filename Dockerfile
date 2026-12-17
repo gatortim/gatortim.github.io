@@ -34,5 +34,5 @@ RUN npm install -g resume-cli \
 
 WORKDIR /build/
 ADD . /build/
-RUN resume init && resume export index.html -t stackoverflow
+RUN resume export index.html -t stackoverflow
 
